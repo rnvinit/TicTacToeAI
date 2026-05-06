@@ -1,10 +1,3 @@
-"""
-Tic Tac Toe AI  —  ToriiMinds LLP
-Developed by Vinit Kumar Shukla
-
-Exhibition-ready: No scrollbars, fixed 3-column layout,
-works on 1366x768 laptop and 1920x1080 kiosk screens.
-"""
 
 import tkinter as tk
 from tkinter import simpledialog, messagebox
