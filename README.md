@@ -10,7 +10,7 @@ Features
 - Attract mode – AI vs AI after idle
 - Heatmaps & last move highlight
 - Leaderboard (Top 5)
-- Exhibition mode – fullscreen + large fonts
+- Mode – fullscreen + large fonts
 
 Run Locally
 python game.py
