@@ -1,16 +1,30 @@
-Tic Tac Toe AI 🤖
+# Tic Tac Toe AI
 
-AI‑powered Tic Tac Toe - featuring Minimax, adaptive learning, leaderboards, and exhibition‑ready UI.
+An interactive Python game demonstrating Minimax, adaptive gameplay and AI decision-making.
 
-Features
-- 3 difficulty levels (Easy / Medium / Hard)
-- 4 AI personalities (Balanced, Aggressive, Defensive, Fun)
-- Learning mode – AI adapts to your first move
-- Challenge mode – Best of 3
-- Attract mode – AI vs AI after idle
-- Heatmaps & last move highlight
-- Leaderboard (Top 5)
-- Mode – fullscreen + large fonts
+## Features
+| Feature | Description |
+| --- | --- |
+| Difficulty | Easy, Medium and Hard |
+| AI personalities | Balanced, Aggressive, Defensive and Fun |
+| Learning mode | Adapts to the player's first move |
+| Challenge mode | Best of three |
+| Attract mode | AI versus AI after inactivity |
+| Visualization | Heatmaps and last-move highlighting |
+| Leaderboard | Top five scores |
+| Presentation | Fullscreen and large-font mode |
 
-Run Locally
+## Getting started
+```bash
+git clone https://github.com/rnvinit/TicTacToeAI.git
+cd TicTacToeAI
 python game.py
+```
+
+The entry point follows the original README. Check project dependencies before execution; runtime has not been tested in this audit.
+
+## Learning objectives
+Explore adversarial search, game-state evaluation, interactive interfaces and adaptive gameplay. The learning mode should not be interpreted as a validated machine learning model without examining its implementation.
+
+## Maintainer
+[Vinit Kumar Shukla](https://github.com/rnvinit)
