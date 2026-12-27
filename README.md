@@ -28,3 +28,9 @@ Explore adversarial search, game-state evaluation, interactive interfaces and ad
 
 ## Maintainer
 [Vinit Kumar Shukla](https://github.com/rnvinit)
+
+## Reproducibility and validation status
+
+**Important:** Minimax confidence is a heuristic score, not a calibrated probability.
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for source-reviewed execution instructions, methodological findings and outstanding validation requirements.
